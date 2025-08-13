@@ -1,0 +1,147 @@
+
+
+/* Basic styling for the body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Container styling */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navigation bar styling */
+ul{
+    background: #d7510e;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius:50px;
+    flex-wrap:nowrap;
+    display: inline-flex;
+    flex-wrap: wrap;
+    padding-right: 25%;
+}
+
+.navbar .logo a {
+    font-size: 1.5em;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.navbar .nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile menu toggle */
+.menu-toggle {
+    display: none;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* Ad content styling */
+.ad-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.flower-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.ad-text {
+    max-width: 600px;
+    margin-left: 20px;
+}
+
+.ad-text h2 {
+    font-size: 1.5em;
+    color: #333;
+}
+
+.ad-text p {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #fff;
+    background: #ff5722;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #e64a19;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #fff;
+    border-top: 1px solid #ddd;
+}
+
+/* Responsive design */
+@media screen(max-width: 600px) {
+    footer {
+        background-color: aqua;
+        display: none;
+        border-bottom: #1c1a18;
+        border: width 10px;
+        width: 100%;
+    }
+
+    .navbar .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        color: #fff;
+    }
+
+    .ad-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ad-text {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+}
